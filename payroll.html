@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Management System | My Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            My Portfolio<span>.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html#home">ホーム</a>
+            <a href="index.html#about">自己紹介</a>
+            <a href="index.html#projects">制作実績</a>
+            <a href="index.html#contact">お問い合わせ</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="theme-toggle" class="theme-btn"
+                    aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+
+        <div class="project-hero-content">
+
+            <p class="project-label">
+                ACADEMIC PROJECT
+            </p>
+
+            <h1>
+                従業員・給与管理システム
+            </h1>
+
+            <p>
+                従業員情報、勤怠情報、休暇申請、給与情報を
+                一元管理するWebベースのシステムです。
+            </p>
+
+            <a href="index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                <span>制作実績に戻る</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Project Information -->
+    <section class="project-detail section">
+
+        <div class="project-main">
+
+            <!-- Overview -->
+            <div class="project-overview">
+
+                <div class="section-heading">
+                    <p>OVERVIEW</p>
+                    <h2>プロジェクト概要</h2>
+                </div>
+
+                <p>
+                    本プロジェクトは、従業員情報、勤怠情報、
+                    休暇申請、給与情報などを一元管理することを
+                    目的として開発したWebベースの従業員管理システムです。
+                </p>
+
+                <p>
+                    本システムには、管理者（Admin）と
+                    従業員（Employee）の2つのユーザー権限があり、
+                    それぞれの役割に応じて異なる機能を利用できます。
+                </p>
+
+                <p>
+                    管理者側では、従業員情報の登録・編集・削除、
+                    部署や役職の管理、勤怠情報の確認、
+                    休暇申請の管理、給与情報の管理などを行います。
+                    一方、従業員側では、自身のプロフィール確認、
+                    出退勤の記録、勤怠履歴の確認、
+                    休暇申請、給与情報の確認などを行うことができます。
+                </p>
+
+                <p>
+                    調査から要件定義、設計、開発、テストまで
+                    一貫して担当し、システム全体の開発に取り組みました。
+                </p>
+
+            </div>
+
+
+            <!-- Admin Role Slider -->
+            <section class="role-section" id="admin-role">
+
+                <div class="section-heading">
+                    <p>ADMINISTRATOR</p>
+                    <h2>管理者機能（Admin Role）</h2>
+                </div>
+
+                <p class="role-description">
+                    管理者は、従業員情報、部署、役職、勤怠情報、
+                    休暇申請、給与情報などを管理できます。
+                </p>
+
+                <div class="image-slider" data-slider>
+
+                    <div class="slider-container">
+
+                        <img src="images/admindashboard_payroll.png"
+                             class="slider-image active"
+                             alt="管理者ダッシュボード">
+
+                        <img src="images/attendance_admin.png"
+                             class="slider-image"
+                             alt="従業員管理画面">
+
+                        <img src="images/payrollmanage_admin.png"
+                             class="slider-image"
+                             alt="勤怠管理画面">
+
+                        <img src="images/leaverequest_admin.png"
+                             class="slider-image"
+                             alt="給与管理画面">
+
+                    </div>
+
+                    <div class="slider-controls">
+
+                        <button class="slider-btn prev-btn"
+                                type="button"
+                                aria-label="Previous image">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+
+                        <span class="slider-counter">1 / 4</span>
+
+                        <button class="slider-btn next-btn"
+                                type="button"
+                                aria-label="Next image">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Employee Role Slider -->
+            <section class="role-section" id="employee-role">
+
+                <div class="section-heading">
+                    <p>EMPLOYEE</p>
+                    <h2>従業員機能（Employee Role）</h2>
+                </div>
+
+                <p class="role-description">
+                    従業員は、自身のプロフィール情報や勤怠履歴を確認し、
+                    出退勤の記録や休暇申請などを行うことができます。
+                </p>
+
+                <div class="image-slider" data-slider>
+
+                    <div class="slider-container">
+
+                        <img src="images/employee_dashboard.png"
+                             class="slider-image active"
+                             alt="従業員ダッシュボード">
+
+                        <img src="images/employee_payrollrecord.png"
+                             class="slider-image"
+                             alt="プロフィール画面">
+
+                        <img src="images/employee_attendance.png"
+                             class="slider-image"
+                             alt="従業員勤怠画面">
+
+                        <img src="images/employee_leaverequest.png"
+                             class="slider-image"
+                             alt="休暇申請画面">
+
+                    </div>
+
+                    <div class="slider-controls">
+
+                        <button class="slider-btn prev-btn"
+                                type="button"
+                                aria-label="Previous image">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+
+                        <span class="slider-counter">1 / 4</span>
+
+                        <button class="slider-btn next-btn"
+                                type="button"
+                                aria-label="Next image">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Purpose -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-bullseye"></i>
+                    <span>開発目的</span>
+                </h2>
+
+                <p>
+                    従業員情報や勤怠情報、給与情報などを
+                    一元管理し、管理者と従業員それぞれの
+                    業務を効率化することを目的としています。
+                </p>
+
+            </div>
+
+
+            <!-- Responsibilities -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-user-gear"></i>
+                    <span>担当業務</span>
+                </h2>
+
+                <ul>
+                    <li>システム開発に関する調査・企画</li>
+                    <li>システム要件の整理とデータベース設計</li>
+                    <li>管理者向け機能の設計・開発</li>
+                    <li>従業員向け機能の設計・開発</li>
+                    <li>画面デザインとユーザーインターフェースの実装</li>
+                    <li>システムの動作確認と不具合修正</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Development Process -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-code"></i>
+                    <span>開発プロセス</span>
+                </h2>
+
+                <ul>
+                    <li>調査・企画：システムの目的と必要な機能を調査</li>
+                    <li>要件定義：管理者と従業員の機能を整理</li>
+                    <li>設計：画面構成とデータベースを設計</li>
+                    <li>開発：PHP、MySQLなどを使用して実装</li>
+                    <li>テスト：各機能の動作確認と修正</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Learning -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-lightbulb"></i>
+                    <span>経験・学んだこと</span>
+                </h2>
+
+                <p>
+                    個人開発を通じて、企画・調査から設計、
+                    開発、テストまでの一連の開発工程を経験しました。
+                    また、ユーザー権限に応じた機能の設計や
+                    データベース管理、Webアプリケーションの
+                    開発に関する理解を深めました。
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Sidebar -->
+        <aside class="project-sidebar">
+
+            <div class="sidebar-card">
+
+                <h3>プロジェクト情報</h3>
+
+                <div class="sidebar-item">
+                    <span>プロジェクト名</span>
+                    <strong>従業員・給与管理システム</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>プロジェクト種別</span>
+                    <strong>学校の個人開発プロジェクト</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>開発形態</span>
+                    <strong>個人開発</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>役割</span>
+                    <strong>Full-Stack Developer</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>使用技術</span>
+                    <strong>PHP, MySQL, HTML, CSS, JavaScript</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>担当範囲</span>
+                    <strong>調査・要件定義・設計・開発・テスト</strong>
+                </div>
+
+            </div>
+
+            <a href="index.html#projects" class="btn primary-btn">
+                <span>制作実績に戻る</span>
+            </a>
+
+        </aside>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+
+        <a href="index.html">トップページ</a>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/project.js"></script>
+</body>
+</html>
