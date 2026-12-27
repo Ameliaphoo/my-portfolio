@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="オンラインバンキングシステムの個人開発プロジェクト紹介">
+    <title>オンラインバンキングシステム | My Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header: shared portfolio framework -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            My Portfolio<span>.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html#home">ホーム</a>
+            <a href="index.html#about">自己紹介</a>
+            <a href="index.html#projects">制作実績</a>
+            <a href="index.html#contact">お問い合わせ</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="theme-toggle" class="theme-btn"
+                    type="button" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+
+        <div class="project-hero-content">
+
+            <p class="project-label">
+                ACADEMIC PROJECT
+            </p>
+
+            <h1>
+                オンラインバンキングシステム
+            </h1>
+
+            <p>
+                銀行職員と顧客の利用を想定し、ユーザー情報や口座情報、
+                取引情報などを管理するオンラインバンキングシステムです。
+            </p>
+
+            <a href="index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                <span>制作実績に戻る</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Project Information -->
+    <section class="project-detail section">
+
+        <div class="project-main">
+
+            <!-- Overview -->
+            <div class="project-overview">
+
+                <div class="section-heading">
+                    <p>OVERVIEW</p>
+                    <h2>プロジェクト概要</h2>
+                </div>
+
+                <p>
+                    本プロジェクトでは、オンラインバンキングの仕組みと
+                    銀行業務におけるビッグデータの活用について調査し、
+                    その内容をもとにオンラインバンキングシステムを
+                    個人で開発しました。
+                </p>
+
+                <p>
+                    システムでは、銀行職員（Bank Employee）と
+                    顧客（Customer）の2種類のユーザーを想定しています。
+                    ユーザーの役割に応じて、利用できる機能を分ける構成です。
+                </p>
+
+                <p>
+                    また、オンラインバンキングに関する文献調査や
+                    アンケートを実施し、収集した情報を整理・分析しました。
+                    調査から設計、開発、動作確認、最終報告書の作成まで、
+                    一連の工程を一人で担当しました。
+                </p>
+
+            </div>
+
+
+            <!-- Bank Employee Role Slider -->
+            <section class="role-section" id="bank-employee-role">
+
+                <div class="section-heading">
+                    <p>BANK EMPLOYEE</p>
+                    <h2>銀行職員機能（Bank Employee Role）</h2>
+                </div>
+
+                <p class="role-description">
+                    銀行職員は、システム内のユーザー情報や口座情報、
+                    取引情報などを管理し、ダッシュボードで全体の情報を
+                    確認することを想定しています。
+                </p>
+
+                <div class="image-slider" data-slider>
+
+                    <div class="slider-container">
+
+                        <img src="images/bank_admin_dashboard.png"
+                             class="slider-image active"
+                             alt="銀行職員ダッシュボード">
+
+                        <img src="images/bank_user_management.png"
+                             class="slider-image"
+                             alt="ユーザー管理画面">
+
+                        <img src="images/bank_account_management.png"
+                             class="slider-image"
+                             alt="口座管理画面">
+
+                        <img src="images/bank_transcation_management.png"
+                             class="slider-image"
+                             alt="取引管理画面">
+
+                    </div>
+
+                    <div class="slider-controls">
+
+                        <button class="slider-btn prev-btn"
+                                type="button"
+                                aria-label="Previous image">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+
+                        <span class="slider-counter">1 / 4</span>
+
+                        <button class="slider-btn next-btn"
+                                type="button"
+                                aria-label="Next image">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Customer Role Slider -->
+            <section class="role-section" id="customer-role">
+
+                <div class="section-heading">
+                    <p>CUSTOMER</p>
+                    <h2>顧客機能（Customer Role）</h2>
+                </div>
+
+                <p class="role-description">
+                    顧客は、自身の登録情報を確認し、オンライン上で
+                    取引を行うことを想定しています。
+                </p>
+
+                <div class="image-slider" data-slider>
+
+                    <div class="slider-container">
+
+                        <img src="images/bank_login.png"
+                             class="slider-image active"
+                             alt="顧客ダッシュボード">
+
+                        <img src="images/account_status.png"
+                             class="slider-image"
+                             alt="顧客情報画面">
+
+                        <img src="images/bank_transfer.png"
+                             class="slider-image"
+                             alt="顧客取引画面">
+
+                    </div>
+
+                    <div class="slider-controls">
+
+                        <button class="slider-btn prev-btn"
+                                type="button"
+                                aria-label="Previous image">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+
+                        <span class="slider-counter">1 / 3</span>
+
+                        <button class="slider-btn next-btn"
+                                type="button"
+                                aria-label="Next image">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Purpose -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-bullseye"></i>
+                    <span>開発目的・調査目的</span>
+                </h2>
+
+                <p>
+                    オンラインバンキングの仕組みを理解するとともに、
+                    銀行業界におけるビッグデータの役割や活用方法について
+                    調査することを目的としました。
+                    また、調査内容をもとにシステムを開発し、
+                    オンラインバンキングへの理解を深めることを目指しました。
+                </p>
+
+            </div>
+
+
+            <!-- Responsibilities -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-user-gear"></i>
+                    <span>担当業務</span>
+                </h2>
+
+                <ul>
+                    <li>プロジェクトの企画・スケジュール管理</li>
+                    <li>オンラインバンキングとビッグデータに関する文献調査</li>
+                    <li>システムの要件整理・設計</li>
+                    <li>銀行職員と顧客の役割・機能の検討</li>
+                    <li>システムの開発・実装</li>
+                    <li>アンケートの作成・データ収集・分析</li>
+                    <li>動作確認および最終報告書の作成</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Development / Research Process -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-code"></i>
+                    <span>開発・調査プロセス</span>
+                </h2>
+
+                <ul>
+                    <li>企画：プロジェクトのテーマと目的を決定</li>
+                    <li>調査：オンラインバンキングとビッグデータに関する情報を収集</li>
+                    <li>要件整理：銀行職員と顧客に必要な機能を整理</li>
+                    <li>設計・開発：システムの構成を検討し、アプリケーションを実装</li>
+                    <li>評価：アンケート結果を整理・分析し、プロジェクトを評価</li>
+                    <li>報告：成果と今後の改善点を最終報告書にまとめる</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Learning -->
+            <div class="detail-block">
+
+                <h2>
+                    <i class="fas fa-lightbulb"></i>
+                    <span>経験・学んだこと</span>
+                </h2>
+
+                <p>
+                    個人開発を通じて、企画・調査から設計、開発、評価、
+                    報告書作成までの一連のプロジェクト工程を経験しました。
+                    また、新しい技術を学びながら実装を進めること、
+                    必要な情報を収集・分析すること、
+                    スケジュールを管理して課題に対応することの重要性を学びました。
+                </p>
+
+                <p>
+                    銀行業務におけるデータ活用について理解を深め、
+                    システム開発と調査・分析の両方に取り組む経験となりました。
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Sidebar -->
+        <aside class="project-sidebar">
+
+            <div class="sidebar-card">
+
+                <h3>プロジェクト情報</h3>
+
+                <div class="sidebar-item">
+                    <span>プロジェクト名</span>
+                    <strong>オンラインバンキングシステム</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>プロジェクト種別</span>
+                    <strong>大学の研究・開発プロジェクト</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>開発形態</span>
+                    <strong>個人開発</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>役割</span>
+                    <strong>Individual Developer</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>使用技術</span>
+                    <strong>JavaFX（実際の実装環境に合わせて確認・修正）</strong>
+                </div>
+
+                <div class="sidebar-item">
+                    <span>担当範囲</span>
+                    <strong>企画・調査・設計・開発・評価・報告書作成</strong>
+                </div>
+
+            </div>
+
+            <a href="index.html#projects" class="btn primary-btn">
+                <span>制作実績に戻る</span>
+            </a>
+
+        </aside>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+
+        <a href="index.html">トップページ</a>
+
+    </footer>
+
+    <!-- Reuse the same scripts as your other project pages -->
+    <script src="js/script.js"></script>
+    <script src="js/project.js"></script>
+
+</body>
+</html>

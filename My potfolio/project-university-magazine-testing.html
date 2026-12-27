@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="大学年次マガジンWebサイトのテスト・品質確認・レポート作成">
+<title>大学年次マガジンWebサイト | My Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/project.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<header class="header">
+<a href="index.html" class="logo">My Portfolio<span>.</span></a>
+<nav class="navbar">
+<a href="index.html#home">ホーム</a><a href="index.html#about">自己紹介</a>
+<a href="index.html#projects">制作実績</a><a href="index.html#contact">お問い合わせ</a>
+</nav>
+<div class="header-actions"><button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></div>
+</header>
+
+<section class="project-hero">
+<div class="project-hero-content">
+<p class="project-label">GROUP PROJECT · QA & DOCUMENTATION</p>
+<h1>大学年次マガジンWebサイト</h1>
+<p>大学の学生・教職員が記事やコンテンツを投稿・管理し、年次マガジンの制作を支援するWebシステムです。本プロジェクトでは、システムテストとプロジェクトレポート作成を担当しました。</p>
+<a href="index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i><span>制作実績に戻る</span></a>
+</div>
+</section>
+
+<section class="project-detail section">
+<div class="project-main">
+
+<div class="project-overview">
+<div class="section-heading"><p>OVERVIEW</p><h2>プロジェクト概要</h2></div>
+<p>本プロジェクトは、大学の年次マガジン制作を支援するWebベースのシステムです。学生が記事や作品を提出し、Marketing Coordinatorが内容を確認・レビューし、Marketing ManagerやSuper Adminが投稿、イベント、ユーザー、レポートなどを管理できる仕組みを目指して、チームで開発しました。</p>
+<p>システムには、Super Admin、Marketing Manager、Marketing Coordinator、Student、Guestなどのユーザー区分があり、役割に応じた機能やアクセス権限が設けられています。記事投稿・レビュー、イベント管理、通知、チャット、統計情報、レポート出力などの機能が含まれます。</p>
+<p>私の担当はプログラミングや機能開発ではなく、完成した機能の動作確認、テストケースの実施、期待結果と実際の結果の比較、テスト結果の記録、およびグループプロジェクトレポートの作成・整理です。</p>
+</div>
+
+<section class="role-section" id="testing">
+<div class="section-heading"><p>SOFTWARE TESTING</p><h2>システムテスト・動作確認</h2></div>
+<p class="role-description">各ユーザーの役割に応じた画面や機能を確認し、正常な操作だけでなく、未入力・不正な入力・誤った認証情報などのケースもテストしました。期待される結果と実際の動作を比較し、結果をテストログに記録しました。</p>
+<div class="image-slider" data-slider>
+<div class="slider-container">
+<img src="images/sitemap.png" class="slider-image active" alt="sitemap">
+<img src="images/test_plan_superadmin.png" class="slider-image" alt="テスト計画superAdmin">
+<img src="images/test_plan_marketing_coordinator.png" class="slider-image" alt="テスト計画Marketingcoordinator">
+<img src="images/test_plan_marketing_manager.png" class="slider-image" alt="テスト計画MarketingManager">
+<img src="images/test_plan_student.png" class="slider-image" alt="テスト計画学生">
+<img src="images/test_plan_guest.png" class="slider-image" alt="テスト計画Guest">
+</div>
+<div class="slider-controls">
+<button class="slider-btn prev-btn" type="button" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+<span class="slider-counter">1 / 6</span>
+<button class="slider-btn next-btn" type="button" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+</div>
+</div>
+<div class="detail-block">
+<h2><i class="fas fa-clipboard-check"></i><span>確認した主な項目</span></h2>
+<ul>
+<li>ログイン画面へのアクセスとユーザー認証</li>
+<li>未入力フォームや不正なメールアドレス形式のバリデーション</li>
+<li>誤ったメールアドレス・パスワードでログインできないこと</li>
+<li>ユーザーの役割に応じたページ表示とアクセス権限</li>
+<li>ユーザー、Faculty、Eventなどの検索・絞り込み</li>
+<li>記事・投稿内容の確認やレビューに関する操作</li>
+<li>ファイルや投稿内容のダウンロード機能</li>
+<li>ダッシュボードの統計情報・レポート表示</li>
+<li>画面表示、エラーメッセージ、レスポンシブ対応</li>
+</ul>
+</div>
+</section>
+
+<section class="role-section" id="test-log">
+<div class="section-heading"><p>TEST EXECUTION & RESULTS</p><h2>テスト実施・結果の記録</h2></div>
+<p class="role-description">テスト計画に沿って操作を行い、各テスト項目について期待結果と実際の結果を確認しました。結果はテストログにまとめ、問題が見つかった場合はチーム内で共有して、開発担当者が確認・修正できるようにしました。</p>
+<div class="image-slider" data-slider>
+<div class="slider-container">
+<img src="images/test_log_super_admin.png" class="slider-image active" alt="Super Adminのテストログ">
+<img src="images/test_log_marketing_manager.png" class="slider-image" alt="Marketing Managerのテストログ">
+<img src="images/test_log_marketing-coordinator.png" class="slider-image" alt="Marketing Coordinatorのテストログ">
+<img src="images/test_log_student.png" class="slider-image" alt="Student機能のテストログ">
+<img src="images/test_log_guest.png" class="slider-image" alt="Guest機能のテストログ">
+</div>
+<div class="slider-controls">
+<button class="slider-btn prev-btn" type="button" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+<span class="slider-counter">1 / 4</span>
+<button class="slider-btn next-btn" type="button" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+</div>
+</div>
+<p>テストログには、テスト対象、操作手順、期待結果、実際の結果、および対応状況を記録しました。ユーザーの立場から操作性やエラーハンドリングも確認しました。</p>
+</section>
+
+<section class="role-section" id="reporting">
+<div class="section-heading"><p>PROJECT DOCUMENTATION</p><h2>レポート・ドキュメント作成</h2></div>
+<p class="role-description">グループで進めたプロジェクトの内容を整理し、開発プロセスやテスト活動、チームの役割分担、成果などをレポートにまとめました。</p>
+<!-- <div class="image-slider" data-slider>
+<div class="slider-container">
+<img src="images/ewsd-project-report.png" class="slider-image active" alt="グループプロジェクトレポート">
+<img src="images/ewsd-agile-documentation.png" class="slider-image" alt="Agile開発ドキュメント">
+<img src="images/ewsd-meeting-minutes.png" class="slider-image" alt="ミーティング議事録">
+</div>
+<div class="slider-controls">
+<button class="slider-btn prev-btn" type="button" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+<span class="slider-counter">1 / 3</span>
+<button class="slider-btn next-btn" type="button" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+</div>
+</div> -->
+<div class="detail-block">
+<h2><i class="fas fa-file-lines"></i><span>担当したドキュメント業務</span></h2>
+<ul>
+<li>テスト計画とテストケースの整理</li>
+<li>テスト実施結果・テストログの記録</li>
+<li>プロジェクトの進捗やチーム活動に関する情報の整理</li>
+<li>Agile開発に関する資料の整理</li>
+<li>グループプロジェクトの最終レポート作成・編集</li>
+</ul>
+</div>
+</section>
+
+<div class="detail-block">
+<h2><i class="fas fa-user-check"></i><span>私の担当・役割</span></h2>
+<p>本プロジェクトでは、システムのテストとレポート作成を担当しました。開発チームが実装した機能をユーザーの視点から確認し、テストケースに沿って操作・検証を行いました。また、テスト結果やプロジェクト活動を整理し、最終レポートにまとめました。</p>
+<p>※本ページでは、担当したテスト・ドキュメント業務を中心に紹介しています。フロントエンドやバックエンドの実装を自分の担当として記載していません。</p>
+</div>
+
+<div class="detail-block">
+<h2><i class="fas fa-lightbulb"></i><span>経験・学んだこと</span></h2>
+<p>このプロジェクトを通じて、テスト計画の作成、テストケースに基づく機能確認、期待結果と実際の結果の比較、テストログの記録など、ソフトウェアテストの基本的な流れを学びました。</p>
+<p>また、複数のユーザー権限を持つWebシステムを確認することで、認証・入力チェック・アクセス権限・検索機能などを幅広くテストする経験を得ました。チームメンバーと問題点や確認結果を共有することの重要性も理解しました。</p>
+</div>
+
+</div>
+
+<aside class="project-sidebar">
+<div class="sidebar-card">
+<h3>プロジェクト情報</h3>
+<div class="sidebar-item"><span>プロジェクト名</span><strong>大学年次マガジンWebサイト</strong></div>
+<div class="sidebar-item"><span>英語名</span><strong>University Annual Magazine Website</strong></div>
+<div class="sidebar-item"><span>チーム</span><strong>Group 6: ApexHorizon</strong></div>
+<div class="sidebar-item"><span>プロジェクト形式</span><strong>グループ開発</strong></div>
+<div class="sidebar-item"><span>担当</span><strong>Software Testing / Reporting</strong></div>
+<div class="sidebar-item"><span>開発手法</span><strong>Agile / Scrum</strong></div>
+<div class="sidebar-item"><span>フロントエンド</span><strong>Next.js / TypeScript / Redux Toolkit</strong></div>
+<div class="sidebar-item"><span>バックエンド</span><strong>NestJS / TypeScript</strong></div>
+<div class="sidebar-item"><span>データベース</span><strong>MongoDB / Prisma ORM</strong></div>
+<div class="sidebar-item"><span>APIドキュメント</span><strong>OpenAPI / Swagger</strong></div>
+</div>
+<a href="index.html#projects" class="btn primary-btn"><span>制作実績に戻る</span></a>
+</aside>
+</section>
+
+<footer class="footer">
+<p>© 2026 My Portfolio. All Rights Reserved.</p>
+<a href="index.html">トップページ</a>
+</footer>
+<script src="js/script.js"></script>
+<script src="js/project.js"></script>
+</body>
+</html>
